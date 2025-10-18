@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELAKKIYA COMMUNICATION</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: rgb(110, 7, 7);
+            color: rgb(243, 239, 239);
+        }
+        h1 {
+            text-align: center;
+            margin: 30px 0;
+        }
+        .card a {
+            text-decoration: none;
+            font-size: 20px;
+            color: rgb(233, 226, 226);
+        }
+        .card a:hover {
+            color: yellow;
+        }
+        .card img {
+            height: 200px;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        .card img:hover {
+            transform: scale(1.1);
+        }
+        footer {
+            background-color: #1a1a1a;
+            color: #ccc;
+            padding: 20px 0;
+            text-align: center;
+            margin-top: 40px;
+        }
+        .glow-header {
+    text-align: center;
+    font-size: 3rem;
+    color: #fff;
+    background: linear-gradient(90deg, #f1ecee, #2c34c7, #00ffe0);
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientMove 3s ease infinite, glow 1.5s ease-in-out infinite alternate;
+    margin: 30px 0;
+}
+
+@keyframes gradientMove {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+@keyframes glow {
+    0% {text-shadow: 0 0 5px #ff0047, 0 0 10px #2c34c7, 0 0 15px #00ffe0;}
+    50% {text-shadow: 0 0 20px #ff0047, 0 0 30px #2c34c7, 0 0 40px #00ffe0;}
+    100% {text-shadow: 0 0 5px #ff0047, 0 0 10px #2c34c7, 0 0 15px #00ffe0;}
+}
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">Elakkiya Communication</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Heading -->
+    <h1 class="glow-header">Welcome to Elakkiya Communication</h1>
+    <!-- Product Cards -->
+    <div class="container">
+        <div class="row g-4">
+            <!-- Card Example -->
+            <div class="col-md-4 col-sm-6">
+                <div class="card bg-dark text-center border-0 h-100">
+                    <img src="keyboard.jpeg" class="card-img-top" alt="Keyboard">
+                    <div class="card-body d-flex flex-column justify-content-end">
+                        <a href="keyboard.jpeg">Keyboard</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card bg-dark text-center border-0 h-100">
+                    <img src="laptop.jpeg" class="card-img-top" alt="Laptop">
+                    <div class="card-body d-flex flex-column justify-content-end">
+                        <a href="laptop.jpeg">Laptop</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card bg-dark text-center border-0 h-100">
+                    <img src="mouse.jpeg" class="card-img-top" alt="Mouse">
+                    <div class="card-body d-flex flex-column justify-content-end">
+                        <a href="mouse.jpeg">Mouse</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card bg-dark text-center border-0 h-100">
+                    <img src="printer.jpeg" class="card-img-top" alt="Printer">
+                    <div class="card-body d-flex flex-column justify-content-end">
+                        <a href="printer.jpeg">Printer</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card bg-dark text-center border-0 h-100">
+                    <img src="toner.jpeg" class="card-img-top" alt="Toner">
+                    <div class="card-body d-flex flex-column justify-content-end">
+                        <a href="toner.jpeg">Toner</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card bg-dark text-center border-0 h-100">
+                    <img src="ups.jpeg" class="card-img-top" alt="UPS">
+                    <div class="card-body d-flex flex-column justify-content-end">
+                        <a href="ups.jpeg">UPS</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 col-sm-6">
+                <div class="card bg-dark text-center border-0 h-100">
+                    <img src="xerox meachine.jpeg" class="card-img-top" alt="Xerox Machine">
+                    <div class="card-body d-flex flex-column justify-content-end">
+                        <a href="xerox meachine.jpeg">Xerox Machine</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        &copy; 2025 Elakkiya Communication. All Rights Reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
